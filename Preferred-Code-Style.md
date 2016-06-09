@@ -1,0 +1,60 @@
+# Challenge Platform Style Guide
+
+We wish to keep this project maintainable and easy to understand for all developers who are familiar with Ruby, JavaScript, Rails, and Angular.  To that end, we have a set of style guidelines which must be adhered to for a successful pull request.
+
+## Global Style and Conventions
+
+ - All code is to be indented **2 spaces**.
+ - All strings are to be used through I18n.  Any new strings introduced must live here as well.
+
+## JavaScript Style and Conventions
+
+ - All Angular code must be wrapped inside of an [IIFE](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#iife).
+ - All non-Angular JavaScript which utilizes `$(document).ready)_` or a variant thereof must expose hooks which allow the code to be tested.  Those hooks must then be wrapped inside of an IIFE.
+  Example:
+  ```
+  // untestable, avoid
+  (function() {
+    'use strict';
+    $(function() {
+      $('[data-popover="true"]').popover();
+    });
+  })();
+
+  // testable, prefer
+  (function() {
+    'use strict';
+    $(function() {
+      invokePopover();
+    });
+  })();
+  var popover = function() {
+    $('[data-popover="true"]').popover();
+  }
+  
+  ```
+ - All JavaScript files must have associated tests with them, where practical.
+ - Use single-quotes instead of double-quotes when creating strings.  We reserve double quotes for HTML entities.
+ - Use `===` and others like it instead of `==` for comparisons.
+ - Prefer HTML data attributes over classes or IDs to perform jQuery searches.
+        
+   Example:
+   ```
+   // avoid
+   $('.class-identifier').jQueryMethod();
+
+   // prefer
+   $('[data-method="value"]').jqueryMethod();
+   ```
+
+## Rails Style and Conventions
+
+ - TBD
+
+## Migrations Style and Conventions
+
+ - TBD
+
+## Sass Style and Conventions
+
+ - TBD
