@@ -6,6 +6,7 @@ We wish to keep this project maintainable and easy to understand for all develop
 
  - All code is to be indented **2 spaces**.
  - All strings are to be used through I18n.  Any new strings introduced must live here as well.
+ - Do not comment out code.  Code that is not being used or code that is not used now but _might_ be later can be revived through our VCS.
 
 ## JavaScript Style and Conventions
 
@@ -56,4 +57,4 @@ We wish to keep this project maintainable and easy to understand for all develop
 
 ## Sass Style and Conventions
 
- - TBD
+ - Follow the guidelines specified at [sass-guidelin.es](https://sass-guidelin.es/#too-long-didnt-read).  Note that we prefer hexadecimal to HSL.
