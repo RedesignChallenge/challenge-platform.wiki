@@ -40,17 +40,17 @@ We wish to keep this project maintainable and easy to understand for all develop
  - All JavaScript files must have associated tests with them, where practical.
  - Use single-quotes instead of double-quotes when creating strings.  We reserve double quotes for HTML entities.
  - Use `===` and others like it instead of `==` for comparisons.
- - Prefer HTML data attributes over classes or IDs to perform jQuery searches.
+ - Discourage the use of IDs to perform jQuery searches.
         
    Example:
    ```
    // avoid
-   $('.class-identifier').jQueryMethod();
-
-   // avoid
    $('#id').jQueryMethod();
 
    // prefer
+   $('.class-identifier').jQueryMethod();
+
+   // acceptable, but less preferred
    $('[data-method="value"]').jQueryMethod();
    ```
 
