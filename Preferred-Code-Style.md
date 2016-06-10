@@ -57,4 +57,4 @@ We wish to keep this project maintainable and easy to understand for all develop
 
 ## Sass Style and Conventions
 
- - Follow the guidelines specified at [sass-guidelin.es](https://sass-guidelin.es/#too-long-didnt-read).  Note that we prefer hexadecimal to HSL.
+ - Follow the guidelines specified at [sass-guidelin.es](https://sass-guidelin.es/#too-long-didnt-read).  Note that we prefer upper-case hexadecimal to HSL.
