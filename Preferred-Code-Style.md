@@ -11,7 +11,7 @@ We wish to keep this project maintainable and easy to understand for all develop
 ## JavaScript Style and Conventions
 
  - All Angular code must be wrapped inside of an [IIFE](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#iife).
- - All non-Angular JavaScript which utilizes `$(document).ready()` or a variant thereof must expose hooks which allow the code to be tested.  Those hooks must then be wrapped inside of an IIFE.
+ - All non-Angular JavaScript which utilizes `$(document).ready()` or a variant thereof must expose hooks which allow the code to be tested.  These hooks must live inside of the `challenge_platform_js` namespace.
   Example:
   ```
   // untestable, avoid
@@ -23,15 +23,18 @@ We wish to keep this project maintainable and easy to understand for all develop
   })();
 
   // testable, prefer
+  var challenge_platform_js = challenge_platform_js || {};
+
   (function() {
     'use strict';
     $(function() {
-      invokePopover();
+      challenge_platform_js.invokePopover();
     });
+    
+    challenge_platform_js.invokePopover = function invokePopover() 
+      $('[data-popover="true"]').popover();
+    }
   })();
-  var popover = function() {
-    $('[data-popover="true"]').popover();
-  }
   
   ```
  - All JavaScript files must have associated tests with them, where practical.
