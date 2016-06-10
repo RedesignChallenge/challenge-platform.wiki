@@ -43,6 +43,9 @@ We wish to keep this project maintainable and easy to understand for all develop
    // avoid
    $('.class-identifier').jQueryMethod();
 
+   // avoid
+   $('#id').jQueryMethod();
+
    // prefer
    $('[data-method="value"]').jQueryMethod();
    ```
