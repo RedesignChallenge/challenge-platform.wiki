@@ -54,6 +54,18 @@ We wish to keep this project maintainable and easy to understand for all develop
    $('[data-method="value"]').jQueryMethod();
    ```
 
+## HTML Style and Conventions
+
+ - All HTML attributes which take a value will use double quotes.
+
+ Example:
+
+    // avoid
+    <div class='style1'></div>
+
+    //prefer
+    <div class="style1"></div>
+
 ## Rails Style and Conventions
 
  - Follow the guidelines specified by the community-curated [Rails Style Guide](https://github.com/bbatsov/rails-style-guide).
