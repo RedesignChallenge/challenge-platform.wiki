@@ -10,7 +10,7 @@ We wish to keep this project maintainable and easy to understand for all develop
 ## JavaScript Style and Conventions
 
  - All Angular code must be wrapped inside of an [IIFE](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#iife).
- - All non-Angular JavaScript which utilizes `$(document).ready)_` or a variant thereof must expose hooks which allow the code to be tested.  Those hooks must then be wrapped inside of an IIFE.
+ - All non-Angular JavaScript which utilizes `$(document).ready()` or a variant thereof must expose hooks which allow the code to be tested.  Those hooks must then be wrapped inside of an IIFE.
   Example:
   ```
   // untestable, avoid
@@ -44,16 +44,12 @@ We wish to keep this project maintainable and easy to understand for all develop
    $('.class-identifier').jQueryMethod();
 
    // prefer
-   $('[data-method="value"]').jqueryMethod();
+   $('[data-method="value"]').jQueryMethod();
    ```
 
 ## Rails Style and Conventions
 
- - TBD
-
-## Migrations Style and Conventions
-
- - TBD
+ - Follow the guidelines specified by the community-curated [Rails Style Guide](https://github.com/bbatsov/rails-style-guide).
 
 ## Sass Style and Conventions
 
