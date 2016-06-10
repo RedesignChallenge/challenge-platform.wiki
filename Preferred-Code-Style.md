@@ -14,7 +14,7 @@ We wish to keep this project maintainable and easy to understand for all develop
  - All non-Angular JavaScript which utilizes `$(document).ready()` or a variant thereof must expose hooks which allow the code to be tested.  These hooks must live inside of the `challenge_platform_js` namespace.
   Example:
   ```
-  // untestable, avoid
+  // untestable; avoid
   (function() {
     'use strict';
     $(function() {
@@ -22,7 +22,7 @@ We wish to keep this project maintainable and easy to understand for all develop
     });
   })();
 
-  // testable, prefer
+  // testable; prefer
   var challenge_platform_js = challenge_platform_js || {};
 
   (function() {
