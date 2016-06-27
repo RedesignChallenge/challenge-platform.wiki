@@ -108,3 +108,57 @@ This is the most manual portion for administrators, as it entirely relies on the
 
 10.  Save!
 
+## Basic Supported User Workflows
+
+At a minimum, the Challenge Platform is capable of supporting these specified workflows.  If there is any discrepancy in which this is not possible, you are encouraged to [file a bug report](https://github.com/RedesignChallenge/challenge-platform/issues) and describe:
+
+ - What behavior you expect
+ - What behavior you're getting
+
+### Anonymous users
+
+ - Visit the home page
+ - Visit the Terms and Conditions page
+ - Visit the Privacy Policy page
+ - Visit the About Us page
+ - Register
+ - Authenticate with previously known and valid credentials
+ - View the current featured challenge
+   - View any challenge, so long as a valid URL for it exists
+ - Interact with content in a non-persisted fashion (until one authenticates)
+   - Comments
+   - Voting
+   - Suggestions
+   - Ideas
+   - Recipes
+   - Solutions
+ - View another user's history
+
+### Registered users
+
+ - All of the above permissions of anonymous users, except:
+   - Register
+   - Authenticate
+
+ ...as they have been presumed to pass these states.
+
+ - Save drafts of content
+   - Comments
+   - Voting
+   - Suggestions
+   - Ideas
+   - Recipes
+   - Solutions
+
+ - Publish content
+   - Comments
+   - Voting
+   - Suggestions
+   - Ideas
+   - Recipes
+   - Solutions
+
+ - View their own history
+ - Update their profile
+ - Upload an avatar
+ - Use their Twitter avatar
