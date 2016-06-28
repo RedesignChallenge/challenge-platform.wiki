@@ -80,9 +80,9 @@ This is the most manual portion for administrators, as it entirely relies on the
  - Links if needed
  - Image if desired
 
-3. Fill out the solution story *here* by selecting "Add a new Solution story".  This will open up a modal with which to create a solution story.
+3. Fill out the solution story here by selecting "Add a new Solution story".  This will open up a modal with which to create a solution story.
 
-4. Fill out in the solution story:
+4. Fill out the solution story:
  - Title
  - Description
  - Image if desired
