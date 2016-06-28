@@ -100,7 +100,6 @@ This is the most manual portion for administrators, as it entirely relies on the
 8. Fill out:
  - Title
  - Description
- - Be sure to set "Steppable" to "solution"!
 
   Repeat Step 8 until you have reached the desired number of steps.
 
